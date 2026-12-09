@@ -65,9 +65,32 @@ export const ui = {
 
 export const about = {
   text: {
-    en: "I'm a Software Developer based in Hanoi with a B.Sc. in Information Technology from Thang Long University (Distinction, GPA 8.6/10). I build full-stack web applications with React, Node.js and Python, and I've worked on the infrastructure side too — from automating marketing workflows with Google Apps Script to setting up a high-availability PostgreSQL cluster for the VinFast AMR project. I like turning slow manual processes into clean, dependable software.",
-    vi: 'Tôi là lập trình viên phần mềm tại Hà Nội, tốt nghiệp Cử nhân Công nghệ Thông tin loại Giỏi tại Đại học Thăng Long (GPA 8.6/10). Tôi xây dựng ứng dụng web full-stack với React, Node.js và Python, đồng thời có kinh nghiệm thực tế về hạ tầng — từ tự động hóa quy trình Marketing bằng Google Apps Script đến dựng cụm PostgreSQL sẵn sàng cao cho dự án VinFast AMR. Tôi thích biến những quy trình thủ công chậm chạp thành phần mềm gọn gàng, đáng tin cậy.',
+    en: "I'm Bui Binh Duong, a software developer who graduated with Distinction in Information Technology from Thang Long University (GPA 8.6/10). Through two hands-on internships — IT Support at Prostech and Dev Intern at Rozitek — I've worked across frontend and backend on real projects: building REST APIs, designing databases and deploying server infrastructure at the VinFast Hai Phong factory.",
+    vi: 'Tôi là Bùi Bình Dương — lập trình viên phần mềm, tốt nghiệp loại Giỏi ngành Công nghệ Thông tin tại Đại học Thăng Long (GPA 8.6/10). Qua hai vị trí thực tập — IT Support tại Prostech và Dev Intern tại Rozitek — tôi đã làm cả Frontend lẫn Backend trên dự án thực tế: xây dựng REST API, thiết kế cơ sở dữ liệu và triển khai hạ tầng server tại nhà máy VinFast Hải Phòng.',
   },
+  points: [
+    {
+      label: { en: 'Strengths', vi: 'Điểm mạnh' },
+      text: {
+        en: 'I work independently across several stacks (React, Python, MySQL/PostgreSQL) and think in systems. I communicate well with clients: I have worked with them directly, written technical documentation and presented solutions to enterprise partners.',
+        vi: 'Làm việc độc lập trên nhiều tech stack (React, Python, MySQL/PostgreSQL), tư duy hệ thống tốt. Giao tiếp tốt: từng làm việc trực tiếp với khách hàng, soạn tài liệu kỹ thuật và trình bày giải pháp cho đối tác doanh nghiệp.',
+      },
+    },
+    {
+      label: { en: 'Improving', vi: 'Đang cải thiện' },
+      text: {
+        en: 'As a fresher, my experience with large-scale software is still limited, so I am actively studying design patterns, clean code and Agile/Scrum.',
+        vi: 'Là Fresher nên kinh nghiệm với phần mềm quy mô lớn còn hạn chế; tôi đang chủ động học design pattern, clean code và quy trình Agile/Scrum.',
+      },
+    },
+    {
+      label: { en: 'Goal', vi: 'Mục tiêu' },
+      text: {
+        en: 'Follow a long-term path to become a full-stack developer who brings real value to the team and the project.',
+        vi: 'Xây dựng lộ trình dài hạn để trở thành Fullstack Developer, đóng góp giá trị thực cho đội nhóm và dự án.',
+      },
+    },
+  ],
   stats: [
     { value: '8.6', unit: '/10', label: { en: 'GPA · Distinction', vi: 'GPA · loại Giỏi' } },
     { value: '2+', unit: { en: 'yrs', vi: 'năm' }, label: { en: 'Industry experience', vi: 'Kinh nghiệm đi làm' } },

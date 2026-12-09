@@ -608,6 +608,33 @@ a {
   font-size: clamp(1rem, 1.35vw, 1.12rem);
   max-width: 60ch;
 }
+.about__points {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.5rem 0 0;
+  max-width: 64ch;
+}
+.about__points div {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1.5px dashed var(--line);
+}
+.about__points dt {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--blue);
+  padding-top: 0.2rem;
+}
+.about__points dd {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
 .about__rule {
   display: block;
   height: 2px;
@@ -1625,6 +1652,10 @@ a {
   .info__split,
   .pv {
     grid-template-columns: 1fr;
+  }
+  .about__points div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
   }
   .timeline li {
     grid-template-columns: 1fr;

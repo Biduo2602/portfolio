@@ -38,6 +38,14 @@ export default function About() {
         <div className="about__body reveal">
           <h2 className="h-display about__title">{t(ui.aboutTitle)}</h2>
           <p className="about__text">{t(about.text)}</p>
+          <dl className="about__points">
+            {about.points.map((pt) => (
+              <div key={pt.label.en}>
+                <dt>{t(pt.label)}</dt>
+                <dd>{t(pt.text)}</dd>
+              </div>
+            ))}
+          </dl>
           <span className="about__rule" />
           <ul className="stats">
             {about.stats.map((s, i) => (
