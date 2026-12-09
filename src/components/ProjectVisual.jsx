@@ -1,4 +1,9 @@
-// Code-drawn visuals for each project (no screenshots needed).
+import Shots from './Shots.jsx'
+import labelsPreview from '../assets/projects/labels-preview.webp'
+import labelsPrint from '../assets/projects/labels-print.webp'
+import labelsRequirements from '../assets/projects/labels-requirements.webp'
+
+// Visuals for each project: code-drawn mock-ups, or real screenshots where available.
 // Each project gets a grid of three tiles, echoing the reference's image collages.
 
 const Win = ({ title, children, dark = false, className = '' }) => (
@@ -14,31 +19,6 @@ const Win = ({ title, children, dark = false, className = '' }) => (
 )
 
 const K = ({ c, children }) => <span className={`tok-${c}`}>{children}</span>
-
-// Deterministic pseudo-QR pattern.
-function QR({ seed = 7, n = 17 }) {
-  const cells = []
-  let x = seed
-  for (let i = 0; i < n * n; i++) {
-    x = (x * 1103515245 + 12345) & 0x7fffffff
-    const r = Math.floor(i / n)
-    const c = i % n
-    const finder = (r < 5 && c < 5) || (r < 5 && c >= n - 5) || (r >= n - 5 && c < 5)
-    if (finder) {
-      const rr = r >= n - 5 ? r - (n - 5) : r
-      const cc = c >= n - 5 ? c - (n - 5) : c
-      const on = rr === 0 || rr === 4 || cc === 0 || cc === 4 || (rr === 2 && cc === 2)
-      if (on) cells.push(<rect key={i} x={c} y={r} width="1" height="1" />)
-    } else if (x % 3 === 0) {
-      cells.push(<rect key={i} x={c} y={r} width="1" height="1" />)
-    }
-  }
-  return (
-    <svg viewBox={`0 0 ${n} ${n}`} className="qr" aria-hidden="true">
-      {cells}
-    </svg>
-  )
-}
 
 function Bookstore() {
   const books = ['#4B4FE8', '#F2B544', '#1B1B5E', '#E86A4B', '#59C3A6', '#C9B8F5', '#F2D4C4', '#2E2E8F']
@@ -87,45 +67,30 @@ function Bookstore() {
   )
 }
 
+// Real screenshots of the label app; customer data is blurred before publishing.
+const labelShots = [
+  {
+    src: labelsPreview,
+    w: 1523,
+    h: 892,
+    caption: { en: 'Preview & create label — product data + customer template', vi: 'Xem trước & tạo tem — dữ liệu sản phẩm + mẫu tem khách hàng' },
+  },
+  {
+    src: labelsPrint,
+    w: 1484,
+    h: 843,
+    caption: { en: 'Print controller & generated ZPL', vi: 'Điều khiển in & lệnh ZPL sinh tự động' },
+  },
+  {
+    src: labelsRequirements,
+    w: 1606,
+    h: 865,
+    caption: { en: 'Customer label requirements', vi: 'Quản lý yêu cầu tem của khách hàng' },
+  },
+]
+
 function Labels() {
-  return (
-    <div className="pv">
-      <div className="pv__wide label-sheet">
-        <div className="label">
-          <div className="label__head">
-            <b>PRODUCT LABEL</b>
-            <span>TPL-04 · 100×60</span>
-          </div>
-          <div className="label__body">
-            <div>
-              <p className="label__sku">SKU 8935-0217</p>
-              <p className="label__name">Sample product · 50 ml</p>
-              <div className="barcode" aria-hidden="true" />
-              <p className="label__code">8 935021 704512</p>
-            </div>
-            <QR seed={11} />
-          </div>
-        </div>
-        <div className="label label--ghost" aria-hidden="true" />
-      </div>
-      <Win title="schema.sql">
-        <pre className="code code--light">
-          <K c="k">label_templates</K>{'\n'}  id · name · size · layout{'\n'}
-          <K c="k">print_jobs</K>{'\n'}  id · template_id · qty · status{'\n'}
-          <K c="k">print_history</K>{'\n'}  id · job_id · printed_at
-        </pre>
-      </Win>
-      <Win title="services.py" dark>
-        <pre className="code">
-          <K c="k">def</K> <K c="f">export_golabel</K>(job):{'\n'}
-          {'  '}tpl = repo.<K c="f">template</K>(job.tpl_id){'\n'}
-          {'  '}<K c="k">return</K> render_cmd(tpl, job){'\n'}
-          {'\n'}
-          <K c="c"># barcode / QR → .cmd</K>
-        </pre>
-      </Win>
-    </div>
-  )
+  return <Shots shots={labelShots} />
 }
 
 function Erp() {

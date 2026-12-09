@@ -1133,6 +1133,117 @@ a {
   background: var(--navy);
 }
 
+/* Real screenshots */
+.shot {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 2px solid var(--navy);
+  background: #fff;
+  cursor: zoom-in;
+  aspect-ratio: 16 / 10;
+}
+.shot:not(.pv__wide) {
+  aspect-ratio: 4 / 3;
+}
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+.shot__caption {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  max-width: calc(100% - 1.2rem);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--paper);
+  font: 700 0.72rem var(--body);
+  text-align: left;
+}
+.shot__zoom {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 1rem;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.2s, transform 0.2s var(--ease);
+}
+.shot:hover .shot__zoom,
+.shot:focus-visible .shot__zoom {
+  opacity: 1;
+  transform: none;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: clamp(0.75rem, 3vw, 2.5rem);
+  background: rgba(21, 21, 107, 0.82);
+  backdrop-filter: blur(4px);
+  animation: fade 0.2s ease;
+  cursor: zoom-out;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+.lightbox figure {
+  margin: 0;
+  max-width: min(1600px, 100%);
+  cursor: default;
+}
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100vh - 8rem);
+  border-radius: 12px;
+  border: 2px solid var(--paper);
+  background: #fff;
+}
+.lightbox figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  color: var(--paper);
+  font-size: 0.9rem;
+}
+.lightbox__nav {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+.lightbox__nav button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--paper);
+  background: transparent;
+  color: var(--paper);
+  font-size: 1rem;
+  cursor: pointer;
+}
+.lightbox__nav button:hover {
+  background: var(--paper);
+  color: var(--navy);
+}
+
 /* Bookstore mock */
 .shop {
   padding: 0.9rem 1rem 1.1rem;
@@ -1197,91 +1308,6 @@ a {
   width: 55%;
   margin-top: 4px;
   background: var(--blue-soft);
-}
-
-/* Label mock */
-.label-sheet {
-  background: var(--blue-soft);
-  padding: clamp(1rem, 3vw, 1.75rem);
-  position: relative;
-  min-height: 220px;
-}
-.label {
-  position: relative;
-  z-index: 1;
-  max-width: 420px;
-  background: #fff;
-  border-radius: 10px;
-  border: 2px solid var(--navy);
-  padding: 0.9rem 1rem;
-  box-shadow: 6px 6px 0 var(--navy);
-  transform: rotate(-1.5deg);
-}
-.label--ghost {
-  position: absolute;
-  z-index: 0;
-  top: 2.2rem;
-  right: clamp(1rem, 6vw, 4rem);
-  width: 45%;
-  height: 65%;
-  box-shadow: none;
-  transform: rotate(5deg);
-  background: var(--paper);
-}
-.label__head {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.7rem;
-  border-bottom: 1.5px dashed var(--line);
-  padding-bottom: 0.4rem;
-  margin-bottom: 0.6rem;
-}
-.label__head b {
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  font-size: 0.95rem;
-  letter-spacing: 0.05em;
-}
-.label__head span {
-  font-family: var(--mono);
-  color: var(--muted);
-}
-.label__body {
-  display: grid;
-  grid-template-columns: 1fr 88px;
-  gap: 1rem;
-  align-items: end;
-}
-.label__sku,
-.label__code {
-  margin: 0;
-  font-family: var(--mono);
-  font-size: 0.7rem;
-}
-.label__name {
-  margin: 0.1rem 0 0.5rem;
-  font-weight: 700;
-  font-size: 0.9rem;
-}
-.barcode {
-  height: 46px;
-  background: repeating-linear-gradient(
-    90deg,
-    #111 0 2px,
-    transparent 2px 4px,
-    #111 4px 5px,
-    transparent 5px 8px,
-    #111 8px 11px,
-    transparent 11px 12px,
-    #111 12px 13px,
-    transparent 13px 16px
-  );
-}
-.qr {
-  width: 88px;
-  height: 88px;
-  fill: #111;
-  shape-rendering: crispEdges;
 }
 
 /* ERP mock */
@@ -1768,6 +1794,18 @@ a {
   .about__points div {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+  .shot__caption {
+    font-size: 0.62rem;
+    padding: 0.2rem 0.55rem;
+  }
+  .lightbox figcaption {
+    flex-wrap: wrap;
+    font-size: 0.82rem;
+  }
+  .lightbox__nav button {
+    width: 36px;
+    height: 36px;
   }
   .timeline li {
     grid-template-columns: 1fr;
