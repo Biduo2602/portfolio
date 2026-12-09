@@ -1,3 +1,13 @@
+import reactIcon from '../assets/tech/react.svg'
+import jsIcon from '../assets/tech/javascript.svg'
+import nodeIcon from '../assets/tech/nodejs.svg'
+import pythonIcon from '../assets/tech/python.svg'
+import javaIcon from '../assets/tech/java.svg'
+import mysqlIcon from '../assets/tech/mysql.svg'
+import postgresIcon from '../assets/tech/postgresql.svg'
+import dockerIcon from '../assets/tech/docker.svg'
+import gitIcon from '../assets/tech/git.svg'
+
 // All portfolio content lives here, so updating the CV never touches the components.
 // A value is either a plain string (same in every language) or { en, vi }.
 
@@ -113,17 +123,17 @@ export const education = {
   ],
 }
 
-// Tiles in the style of the reference's app icons: short code + brand-ish accent.
+// Tech logos: original-colour SVGs from Devicon (MIT, see src/assets/tech/LICENSE-devicon.txt).
 export const techTiles = [
-  { code: 'Re', name: 'React', color: '#61DAFB' },
-  { code: 'JS', name: 'JavaScript', color: '#F7DF1E' },
-  { code: 'Nd', name: 'Node.js', color: '#8CC84B' },
-  { code: 'Py', name: 'Python', color: '#FFD43B' },
-  { code: 'Jv', name: 'Java', color: '#F89820' },
-  { code: 'SQL', name: 'MySQL', color: '#4DB3D9' },
-  { code: 'Pg', name: 'PostgreSQL', color: '#8FB4E3' },
-  { code: 'Dk', name: 'Docker', color: '#2496ED' },
-  { code: 'Git', name: 'Git / GitHub', color: '#F05032' },
+  { name: 'React', icon: reactIcon },
+  { name: 'JavaScript', icon: jsIcon },
+  { name: 'Node.js', icon: nodeIcon },
+  { name: 'Python', icon: pythonIcon },
+  { name: 'Java', icon: javaIcon },
+  { name: 'MySQL', icon: mysqlIcon },
+  { name: 'PostgreSQL', icon: postgresIcon },
+  { name: 'Docker', icon: dockerIcon },
+  { name: 'Git', icon: gitIcon },
 ]
 
 export const skillGroups = [

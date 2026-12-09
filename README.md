@@ -54,4 +54,5 @@ Check locally with `npx wrangler deploy --dry-run` after `npm run build`.
 Layout inspired by the Behance project
 [“Graphic Design – Portfolio” by Sebastian Baldeon](https://www.behance.net/gallery/220534229/Graphic-Design-Portfolio)
 (cream paper, electric blue, condensed display type, marquee strips), adapted for a software developer.
-All content and code in this repository are my own.
+Tech logos in `src/assets/tech/` are from [Devicon](https://devicon.dev) (MIT License, see `LICENSE-devicon.txt`).
+All other content and code in this repository are my own.

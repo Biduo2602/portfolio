@@ -36,8 +36,8 @@ export default function InfoGrid() {
         <Heading>{t(ui.techTitle)}</Heading>
         <ul className="tiles">
           {techTiles.map((tile) => (
-            <li key={tile.code} className="tile" style={{ '--accent': tile.color }} title={tile.name}>
-              <span className="tile__code">{tile.code}</span>
+            <li key={tile.name} className="tile">
+              <img className="tile__logo" src={tile.icon} alt="" width="44" height="44" loading="lazy" />
               <span className="tile__name">{tile.name}</span>
             </li>
           ))}
