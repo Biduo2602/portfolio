@@ -1,0 +1,57 @@
+# Bui Binh Duong — Developer Portfolio
+
+Personal portfolio website for **Bui Binh Duong**, Software Developer (Hanoi, Vietnam).
+Bilingual (English / Tiếng Việt), responsive, built as a static React app and deployed on Cloudflare Pages.
+
+**Live:** _add the Cloudflare Pages URL here_
+
+## Tech
+
+- **React 19** + **Vite** — component-based single page, static build
+- Plain CSS with design tokens (custom properties), no UI framework
+- Self-hosted fonts via `@fontsource` (Anton, Be Vietnam Pro, JetBrains Mono — all with Vietnamese glyphs)
+- Tiny i18n layer (`src/i18n.jsx`): React context + `{ en, vi }` content objects, `?lang=vi` URL support, choice saved in `localStorage`
+- Scroll-reveal with `IntersectionObserver`; animations disabled under `prefers-reduced-motion`
+- Project visuals are drawn in code (HTML/CSS/SVG), so there are no screenshots to keep in sync
+
+## Structure
+
+```
+src/
+  data/content.js        ← every piece of text on the site (edit this to update the CV)
+  i18n.jsx               ← language context, t() helper, **bold** renderer
+  components/
+    Nav, Hero, Marquee, About, InfoGrid, SectionBand,
+    Experience, Projects, ProjectVisual, Contact, icons
+  styles.css             ← tokens + all styles
+public/
+  Bui-Binh-Duong-CV.pdf  ← downloadable CV
+  avatar.jpg             ← portrait (optional; falls back to initials)
+```
+
+## Run locally
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # outputs dist/
+```
+
+## Deploy (Cloudflare Pages)
+
+Connected to this GitHub repo: every push to `main` rebuilds the site.
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | Vite (or None) |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+
+Manual alternative: `npx wrangler pages deploy dist --project-name duongbui-portfolio`.
+
+## Design credit
+
+Layout inspired by the Behance project
+[“Graphic Design – Portfolio” by Sebastian Baldeon](https://www.behance.net/gallery/220534229/Graphic-Design-Portfolio)
+(cream paper, electric blue, condensed display type, marquee strips), adapted for a software developer.
+All content and code in this repository are my own.
