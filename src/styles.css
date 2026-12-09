@@ -569,6 +569,10 @@ a {
   object-fit: cover;
   border-radius: 26px;
 }
+.about__photo img {
+  object-position: center;
+  box-shadow: 0 0 0 3px var(--navy);
+}
 .about__initials {
   display: grid;
   place-items: center;

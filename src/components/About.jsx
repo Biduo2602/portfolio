@@ -17,7 +17,14 @@ export default function About() {
         <div className="about__photo reveal">
           <div className="about__blob" aria-hidden="true" />
           {hasPhoto ? (
-            <img src={profile.avatar} alt={profile.name} onError={() => setHasPhoto(false)} />
+            <img
+              src={profile.avatar}
+              alt={`${profile.name} — portrait`}
+              width="576"
+              height="720"
+              loading="lazy"
+              onError={() => setHasPhoto(false)}
+            />
           ) : (
             <div className="about__initials" aria-label={profile.name}>
               {profile.initials}
