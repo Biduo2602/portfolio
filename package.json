@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/anton": "^5.1.0",
+    "@fontsource-variable/lexend": "^5.3.1",
     "@fontsource/be-vietnam-pro": "^5.1.0",
     "@fontsource/jetbrains-mono": "^5.1.0",
     "react": "^19.0.0",

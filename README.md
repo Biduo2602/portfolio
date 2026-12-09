@@ -9,7 +9,7 @@ Bilingual (English / Tiếng Việt), responsive, built as a static React app an
 
 - **React 19** + **Vite** — component-based single page, static build
 - Plain CSS with design tokens (custom properties), no UI framework
-- Self-hosted fonts via `@fontsource` (Anton, Be Vietnam Pro, JetBrains Mono — all with Vietnamese glyphs)
+- Self-hosted fonts via `@fontsource` (Lexend variable for headings, Be Vietnam Pro, JetBrains Mono — all with full Vietnamese glyphs)
 - Tiny i18n layer (`src/i18n.jsx`): React context + `{ en, vi }` content objects, `?lang=vi` URL support, choice saved in `localStorage`
 - Scroll-reveal with `IntersectionObserver`; animations disabled under `prefers-reduced-motion`
 - Project visuals are drawn in code (HTML/CSS/SVG), so there are no screenshots to keep in sync
