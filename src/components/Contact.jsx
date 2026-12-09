@@ -35,7 +35,7 @@ export default function Contact() {
             </a>
           </li>
           <li>
-            <a href={`mailto:${profile.email}`}>{profile.email}</a>
+            <EmailMenu variant="link" />
           </li>
           <li>
             <a href={profile.phoneHref}>{profile.phone}</a>

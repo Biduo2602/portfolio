@@ -1,6 +1,7 @@
 import { useLang } from '../i18n.jsx'
 import { education, interests, languages, leadership, profile, skillGroups, techTiles, ui } from '../data/content.js'
 import { GitHub, LinkedIn, Mail, Phone, Pin, Sparkle } from './icons.jsx'
+import EmailMenu from './EmailMenu.jsx'
 
 const Heading = ({ children }) => (
   <h3 className="h-section">
@@ -17,7 +18,7 @@ export default function InfoGrid() {
         <Heading>{t(ui.contactTitle)}</Heading>
         <ul className="contact-list">
           <li>
-            <Mail /> <a href={`mailto:${profile.email}`}>{profile.email}</a>
+            <Mail /> <EmailMenu variant="link" placement="bottom" />
           </li>
           <li>
             <Phone /> <a href={profile.phoneHref}>{profile.phone}</a>

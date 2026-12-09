@@ -1514,6 +1514,44 @@ a {
     transform: translate(-50%, 8px);
   }
 }
+.email-menu--bottom .email-menu__panel {
+  left: 0;
+  top: calc(100% + 0.6rem);
+  bottom: auto;
+  transform: none;
+  animation-name: pop-down;
+}
+@keyframes pop-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.email-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+  border-bottom: 1px solid transparent;
+  word-break: break-all;
+}
+.email-link:hover,
+.email-link[aria-expanded='true'] {
+  border-color: currentColor;
+}
+.contact-list .email-link:hover,
+.contact-list .email-link[aria-expanded='true'] {
+  color: var(--blue);
+}
+.contact__links .email-link {
+  opacity: 0.9;
+}
+.contact__links .email-link:hover {
+  opacity: 1;
+}
 .email-menu__title {
   margin: 0.25rem 0.6rem 0.4rem;
   font-size: 0.72rem;
@@ -1522,8 +1560,8 @@ a {
   letter-spacing: 0.08em;
   color: var(--muted);
 }
-.email-menu__panel a,
-.email-menu__panel button {
+.email-menu .email-menu__panel a,
+.email-menu .email-menu__panel button {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1536,13 +1574,16 @@ a {
   color: inherit;
   font: 700 0.92rem var(--body);
   text-decoration: none;
+  opacity: 1;
   cursor: pointer;
 }
-.email-menu__panel a:hover,
-.email-menu__panel button:hover {
+.email-menu .email-menu__panel a:hover,
+.email-menu .email-menu__panel button:hover {
+  text-decoration: none;
+  opacity: 1;
   background: var(--blue-soft);
 }
-.email-menu__panel button {
+.email-menu .email-menu__panel button {
   margin-top: 0.25rem;
   border-top: 1.5px dashed var(--line);
   border-radius: 0 0 10px 10px;

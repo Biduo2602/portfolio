@@ -5,7 +5,9 @@ import { Arrow, Mail } from './icons.jsx'
 
 // A plain mailto: link does nothing visible when the visitor has no default mail app
 // (common on Windows + webmail). Offer webmail compose links and a copy button instead.
-export default function EmailMenu() {
+// variant 'button': the big CTA. variant 'link': the address shown as plain text.
+// placement 'top' opens above, centred; 'bottom' opens below, left-aligned.
+export default function EmailMenu({ variant = 'button', placement = 'top' }) {
   const { t } = useLang()
   const [open, setOpen] = useState(false)
   const [copied, setCopied] = useState(false)
@@ -47,15 +49,21 @@ export default function EmailMenu() {
   }
 
   return (
-    <div className="email-menu" ref={ref}>
+    <div className={`email-menu email-menu--${placement}`} ref={ref}>
       <button
         type="button"
-        className="btn btn--light"
+        className={variant === 'link' ? 'email-link' : 'btn btn--light'}
         aria-haspopup="true"
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
       >
-        <Mail /> {t(ui.sayHello)} <Arrow />
+        {variant === 'link' ? (
+          to
+        ) : (
+          <>
+            <Mail /> {t(ui.sayHello)} <Arrow />
+          </>
+        )}
       </button>
 
       {open && (
