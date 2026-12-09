@@ -1,5 +1,10 @@
+// Cloudflare Workers static-assets config.
+// Cloudflare runs `npm run build`, then `npx wrangler deploy` uploads ./dist.
 {
-  "name": "duongbui-portfolio",
-  "pages_build_output_dir": "./dist",
-  "compatibility_date": "2026-12-01"
+  "name": "portfolio",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
 }

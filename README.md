@@ -1,9 +1,9 @@
 # Bui Binh Duong — Developer Portfolio
 
 Personal portfolio website for **Bui Binh Duong**, Software Developer (Hanoi, Vietnam).
-Bilingual (English / Tiếng Việt), responsive, built as a static React app and deployed on Cloudflare Pages.
+Bilingual (English / Tiếng Việt), responsive, built as a static React app and deployed on Cloudflare Workers.
 
-**Live:** _add the Cloudflare Pages URL here_
+**Live:** _add the Cloudflare URL here_
 
 ## Tech
 
@@ -37,17 +37,17 @@ npm run dev      # http://localhost:5173
 npm run build    # outputs dist/
 ```
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers)
 
-Connected to this GitHub repo: every push to `main` rebuilds the site.
+The Cloudflare Worker `portfolio` is connected to this GitHub repo: every push to `main` rebuilds and deploys.
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | Vite (or None) |
 | Build command | `npm run build` |
-| Output directory | `dist` |
+| Deploy command | `npx wrangler deploy` |
 
-Manual alternative: `npx wrangler pages deploy dist --project-name duongbui-portfolio`.
+`wrangler.jsonc` tells Wrangler to upload the static `dist/` folder as Worker assets (no Worker script needed).
+Check locally with `npx wrangler deploy --dry-run` after `npm run build`.
 
 ## Design credit
 
