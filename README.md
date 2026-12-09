@@ -3,7 +3,7 @@
 Personal portfolio website for **Bui Binh Duong**, Software Developer (Hanoi, Vietnam).
 Bilingual (English / Tiếng Việt), responsive, built as a static React app and deployed on Cloudflare Workers.
 
-**Live:** https://portfolio.friday-fc.workers.dev · Tiếng Việt: https://portfolio.friday-fc.workers.dev/?lang=vi
+**Live:** https://portfolio.duong-bui.workers.dev · Tiếng Việt: https://portfolio.duong-bui.workers.dev/?lang=vi
 
 ## Tech
 
