@@ -69,6 +69,11 @@ export const ui = {
     vi: 'Tôi đang tìm vị trí Lập trình viên phần mềm để xây dựng sản phẩm từ đầu đến cuối. Nếu hồ sơ của tôi phù hợp với đội ngũ của bạn, rất mong được trao đổi.',
   },
   sayHello: { en: 'Send me an email', vi: 'Gửi email cho tôi' },
+  emailVia: { en: 'Write to me with', vi: 'Gửi email bằng' },
+  emailApp: { en: 'Mail app on this device', vi: 'Ứng dụng email trên máy' },
+  emailCopy: { en: 'Copy', vi: 'Sao chép' },
+  emailCopied: { en: 'Email address copied', vi: 'Đã sao chép địa chỉ email' },
+  emailSubject: { en: 'Job opportunity for Bui Binh Duong', vi: 'Cơ hội việc làm cho Bùi Bình Dương' },
   rights: { en: 'Designed & built with React + Vite', vi: 'Thiết kế & lập trình bằng React + Vite' },
   backToTop: { en: 'Back to top', vi: 'Lên đầu trang' },
 }

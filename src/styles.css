@@ -1485,6 +1485,86 @@ a {
   justify-content: center;
   gap: 0.75rem;
 }
+.email-menu {
+  position: relative;
+}
+.email-menu > .btn {
+  cursor: pointer;
+  font-family: var(--body);
+}
+.email-menu__panel {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  bottom: calc(100% + 0.75rem);
+  transform: translateX(-50%);
+  width: min(320px, calc(100vw - 2rem));
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  background: var(--paper);
+  border: 2px solid var(--navy);
+  box-shadow: 6px 6px 0 var(--navy);
+  color: var(--navy);
+  text-align: left;
+  animation: pop 0.18s var(--ease);
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+}
+.email-menu__title {
+  margin: 0.25rem 0.6rem 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.email-menu__panel a,
+.email-menu__panel button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: 700 0.92rem var(--body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.email-menu__panel a:hover,
+.email-menu__panel button:hover {
+  background: var(--blue-soft);
+}
+.email-menu__panel button {
+  margin-top: 0.25rem;
+  border-top: 1.5px dashed var(--line);
+  border-radius: 0 0 10px 10px;
+}
+.email-menu__addr {
+  font-weight: 500;
+  font-size: 0.82rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.email-menu__copy {
+  flex-shrink: 0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--paper);
+  font-size: 0.75rem;
+}
+.is-copied .email-menu__copy {
+  background: #2fbf71;
+}
 .contact__links {
   display: flex;
   flex-wrap: wrap;

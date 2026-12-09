@@ -1,7 +1,8 @@
 import { useLang } from '../i18n.jsx'
 import { profile, ui } from '../data/content.js'
-import { Arrow, Download, GitHub, LinkedIn, Mail, Sparkle } from './icons.jsx'
+import { Download, GitHub, LinkedIn, Sparkle } from './icons.jsx'
 import Marquee from './Marquee.jsx'
+import EmailMenu from './EmailMenu.jsx'
 
 export default function Contact() {
   const { t } = useLang()
@@ -16,9 +17,7 @@ export default function Contact() {
         <p className="contact__text">{t(ui.contactText)}</p>
 
         <div className="contact__actions">
-          <a className="btn btn--light" href={`mailto:${profile.email}`}>
-            <Mail /> {t(ui.sayHello)} <Arrow />
-          </a>
+          <EmailMenu />
           <a className="btn btn--ghost" href={profile.cv} download>
             <Download /> {t(ui.downloadCv)}
           </a>
