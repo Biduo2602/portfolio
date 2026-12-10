@@ -7,6 +7,11 @@ import bsDetail from '../assets/projects/bookstore-detail.webp'
 import bsCart from '../assets/projects/bookstore-cart.webp'
 import bsLogin from '../assets/projects/bookstore-login.webp'
 import bsAdmin from '../assets/projects/bookstore-admin.webp'
+import erpHrm from '../assets/projects/erp-hrm-dashboard.webp'
+import erpEmployees from '../assets/projects/erp-employees.webp'
+import erpOrders from '../assets/projects/erp-sales-orders.webp'
+import erpInventory from '../assets/projects/erp-inventory.webp'
+import erpFinance from '../assets/projects/erp-finance.webp'
 
 // Visuals for each project: code-drawn mock-ups, or real screenshots where available.
 // Each project gets a grid of three tiles, echoing the reference's image collages.
@@ -64,59 +69,18 @@ function Labels() {
   return <Shots shots={labelShots} />
 }
 
+// Real screenshots of the ERP portal (branch feature-frontend-hrm), run locally on its
+// json-server sample data; personal details in that data were replaced before capture.
+const erpShots = [
+  { src: erpHrm, w: 1440, h: 900, caption: { en: 'HR dashboard — headcount, attendance, departments', vi: 'Dashboard Nhân sự — nhân sự, chuyên cần, phòng ban' } },
+  { src: erpEmployees, w: 1440, h: 900, caption: { en: 'Employee records with filters & CRUD', vi: 'Hồ sơ nhân viên — bộ lọc & CRUD' } },
+  { src: erpOrders, w: 1440, h: 900, caption: { en: 'Sales — order management', vi: 'Bán hàng — quản lý đơn hàng' } },
+  { src: erpInventory, w: 1440, h: 900, caption: { en: 'Supply chain — stock on hand', vi: 'Chuỗi cung ứng — tồn kho' } },
+  { src: erpFinance, w: 1440, h: 900, caption: { en: 'Finance & accounting dashboard', vi: 'Dashboard Tài chính – Kế toán' } },
+]
+
 function Erp() {
-  const bars = [40, 65, 52, 80, 58, 92, 70]
-  return (
-    <div className="pv">
-      <Win title="erp / dashboard" className="pv__wide">
-        <div className="erp">
-          <aside className="erp__side">
-            <b>ERP</b>
-            <span className="is-on">Inventory</span>
-            <span>Sales</span>
-            <span>HR</span>
-            <span>Reports</span>
-          </aside>
-          <div className="erp__main">
-            <div className="erp__cards">
-              <div>
-                <small>Stock items</small>
-                <b>1 248</b>
-              </div>
-              <div>
-                <small>Orders</small>
-                <b>86</b>
-              </div>
-              <div>
-                <small>Staff</small>
-                <b>42</b>
-              </div>
-            </div>
-            <div className="erp__chart">
-              {bars.map((h, i) => (
-                <span key={i} style={{ height: `${h}%` }} />
-              ))}
-            </div>
-          </div>
-        </div>
-      </Win>
-      <div className="pv__modules">
-        <span>Inventory</span>
-        <span>Sales</span>
-        <span>HR</span>
-      </div>
-      <Win title="src/modules" dark>
-        <pre className="code">
-          <K c="k">modules/</K>{'\n'}
-          {'  '}inventory/{'\n'}
-          {'  '}sales/{'\n'}
-          {'  '}hr/{'\n'}
-          <K c="k">components/</K>{'\n'}
-          {'  '}<K c="f">DataTable.jsx</K>
-        </pre>
-      </Win>
-    </div>
-  )
+  return <Shots shots={erpShots} />
 }
 
 function Vinfast() {

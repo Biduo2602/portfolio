@@ -1244,108 +1244,6 @@ a {
   color: var(--navy);
 }
 
-/* ERP mock */
-.erp {
-  display: grid;
-  grid-template-columns: 110px 1fr;
-  min-height: 200px;
-}
-.erp__side {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  padding: 0.9rem 0.75rem;
-  background: var(--navy);
-  color: #c9c9f5;
-  font-size: 0.72rem;
-}
-.erp__side b {
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  font-size: 1.1rem;
-  color: var(--paper);
-  margin-bottom: 0.4rem;
-}
-.erp__side span {
-  padding: 0.25rem 0.5rem;
-  border-radius: 6px;
-}
-.erp__side .is-on {
-  background: var(--blue);
-  color: #fff;
-}
-.erp__main {
-  padding: 0.9rem 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.8rem;
-}
-.erp__cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.6rem;
-}
-.erp__cards div {
-  background: var(--paper);
-  border-radius: 10px;
-  padding: 0.5rem 0.7rem;
-  border: 1.5px solid var(--line);
-}
-.erp__cards small {
-  display: block;
-  font-size: 0.65rem;
-  color: var(--muted);
-}
-.erp__cards b {
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  font-size: 1.35rem;
-  color: var(--navy);
-}
-.erp__chart {
-  flex: 1;
-  display: flex;
-  align-items: flex-end;
-  gap: 8px;
-  min-height: 80px;
-  padding: 0.5rem;
-  border-radius: 10px;
-  background: linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 25%;
-}
-.erp__chart span {
-  flex: 1;
-  border-radius: 5px 5px 0 0;
-  background: var(--blue);
-}
-.erp__chart span:nth-child(even) {
-  background: var(--blue-2);
-  opacity: 0.6;
-}
-.pv__modules {
-  display: grid;
-  gap: 0.5rem;
-  align-content: center;
-  padding: 1rem;
-  background: var(--blue);
-}
-.pv__modules span {
-  padding: 0.65rem 1rem;
-  border-radius: 12px;
-  background: var(--paper);
-  color: var(--navy);
-  font-family: var(--display);
-  font-weight: var(--display-weight);
-  font-size: 1.15rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-.pv__modules span:nth-child(2) {
-  margin-left: 1.25rem;
-}
-.pv__modules span:nth-child(3) {
-  margin-left: 2.5rem;
-}
-
 /* Architecture diagram */
 .arch {
   background: var(--paper-2);
@@ -1738,17 +1636,6 @@ a {
   }
   .timeline__left {
     text-align: left;
-  }
-  .erp {
-    grid-template-columns: 1fr;
-  }
-  .erp__side {
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-  }
-  .erp__side b {
-    margin: 0 0.5rem 0 0;
   }
   .contact__bottom {
     justify-content: center;

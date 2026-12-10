@@ -308,7 +308,7 @@ export const projects = [
       },
     ],
     stack: ['Next.js', 'React', 'Vite', 'JavaScript'],
-    repo: 'https://github.com/mcliw/ERP-KLTN',
+    repo: 'https://github.com/ArsNeonci/ERP-KLTN/tree/feature-frontend-hrm',
   },
   {
     id: 'vinfast',
