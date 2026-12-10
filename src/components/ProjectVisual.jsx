@@ -2,6 +2,11 @@ import Shots from './Shots.jsx'
 import labelsPreview from '../assets/projects/labels-preview.webp'
 import labelsPrint from '../assets/projects/labels-print.webp'
 import labelsRequirements from '../assets/projects/labels-requirements.webp'
+import bsHome from '../assets/projects/bookstore-home.webp'
+import bsDetail from '../assets/projects/bookstore-detail.webp'
+import bsCart from '../assets/projects/bookstore-cart.webp'
+import bsLogin from '../assets/projects/bookstore-login.webp'
+import bsAdmin from '../assets/projects/bookstore-admin.webp'
 
 // Visuals for each project: code-drawn mock-ups, or real screenshots where available.
 // Each project gets a grid of three tiles, echoing the reference's image collages.
@@ -20,51 +25,17 @@ const Win = ({ title, children, dark = false, className = '' }) => (
 
 const K = ({ c, children }) => <span className={`tok-${c}`}>{children}</span>
 
+// Real screenshots of the bookstore app, run locally with its sample data.
+const bookstoreShots = [
+  { src: bsHome, w: 1440, h: 900, caption: { en: 'Storefront — categories, seller filter, product grid', vi: 'Trang chủ — danh mục, lọc nhà cung cấp, lưới sản phẩm' } },
+  { src: bsDetail, w: 1440, h: 900, caption: { en: 'Book details & add to cart', vi: 'Chi tiết sách & thêm vào giỏ' } },
+  { src: bsCart, w: 1440, h: 900, caption: { en: 'Cart & order summary', vi: 'Giỏ hàng & tóm tắt đơn' } },
+  { src: bsLogin, w: 1440, h: 900, caption: { en: 'JWT sign-in', vi: 'Đăng nhập JWT' } },
+  { src: bsAdmin, w: 1440, h: 900, caption: { en: 'Admin — product CRUD', vi: 'Trang quản trị — CRUD sản phẩm' } },
+]
+
 function Bookstore() {
-  const books = ['#4B4FE8', '#F2B544', '#1B1B5E', '#E86A4B', '#59C3A6', '#C9B8F5', '#F2D4C4', '#2E2E8F']
-  return (
-    <div className="pv">
-      <Win title="bookstore.app" className="pv__wide">
-        <div className="shop">
-          <div className="shop__nav">
-            <b>BOOK·STORE</b>
-            <span>Fiction</span>
-            <span>Tech</span>
-            <span>Kids</span>
-            <span className="shop__cart">
-              Cart <em>3</em>
-            </span>
-          </div>
-          <div className="shop__grid">
-            {books.map((c, i) => (
-              <div className="book" key={i}>
-                <div className="book__cover" style={{ background: c }}>
-                  <span />
-                  <span />
-                </div>
-                <div className="book__line" />
-                <div className="book__line book__line--short" />
-              </div>
-            ))}
-          </div>
-        </div>
-      </Win>
-      <Win title="routes/api.js" dark>
-        <pre className="code">
-          <K c="m">GET</K>   /api/products{'\n'}
-          <K c="m">GET</K>   /api/products/<K c="v">:id</K>{'\n'}
-          <K c="p">POST</K>  /api/cart{'\n'}
-          <K c="p">POST</K>  /api/orders{'\n'}
-          <K c="p">POST</K>  /api/auth/login{'\n'}
-          <K c="c">// JWT-protected routes</K>
-        </pre>
-      </Win>
-      <div className="pv__stat pv__stat--blue">
-        <strong>REST</strong>
-        <span>Node.js · Express · React</span>
-      </div>
-    </div>
-  )
+  return <Shots shots={bookstoreShots} />
 }
 
 // Real screenshots of the label app; customer data is blurred before publishing.
