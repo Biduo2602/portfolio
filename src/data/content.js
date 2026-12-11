@@ -178,7 +178,7 @@ export const leadership = [
   {
     when: '2022 – 2025',
     title: { en: 'Vice President', vi: 'Phó Chủ nhiệm' },
-    org: { en: 'IT Club (TLIT) — Thang Long University', vi: 'CLB Tin học (TLIT) — ĐH Thăng Long' },
+    org: { en: 'IT Club (TLIT) — Thang Long University', vi: 'CLB Công nghệ thông tin (TLIT) — ĐH Thăng Long' },
     note: {
       en: 'Member → Head of Communications (2023) → Vice President (2024). Organised Chao Khoa orientation and the TFI (Tools For Idea) competition.',
       vi: 'Thành viên → Trưởng ban Truyền thông (2023) → Phó Chủ nhiệm (2024). Tổ chức Chào Khóa và cuộc thi TFI (Tools For Idea).',
