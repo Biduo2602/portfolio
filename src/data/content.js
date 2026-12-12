@@ -24,7 +24,7 @@ export const profile = {
   githubLabel: 'github.com/Biduo2602',
   linkedin: 'https://www.linkedin.com/in/b%C3%B9i-b%C3%ACnh-d%C6%B0%C6%A1ng-232986259/',
   linkedinLabel: 'linkedin.com/in/bùi-bình-dương',
-  cv: '/Bui-Binh-Duong-CV.pdf',
+  cv: { en: '/Bui-Binh-Duong-CV.pdf', vi: '/Bui-Binh-Duong-CV-VI.pdf' },
   // Put a portrait at public/avatar.jpg — the About section falls back to initials if it is missing.
   avatar: '/avatar.jpg',
   year: '2026',
